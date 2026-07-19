@@ -1,0 +1,10 @@
+a = int(input("enter the number"))
+b= int(input("enter the number"))
+op = " +, - , * ,/"
+print("addition" ,a+b)
+print("substraction" , a-b)
+print("multiplication" , a*b)
+print("division " , a/b)
+print("floor division " , a//b)
+print("exponential" , a**b)
+print("modulo" , a%b)
